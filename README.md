@@ -1,40 +1,46 @@
 # Análise de Ads no Claude
 
-Um pacote de prompts em português que transforma o Claude num analista de tráfego pago. Você cola os dados da sua conta (ou conecta via MCP) e o Claude roda a análise: diagnóstico de CPA, caça-desperdício, fadiga de criativo, auditoria de conta, relatório pro cliente e mais.
+Um pacote de prompts em português que transforma o Claude num analista de tráfego pago. Você conecta sua conta (ou cola os dados) e o Claude audita: diagnóstico de CPA, caça-desperdício, fadiga de criativo, auditoria de conta, relatório pro cliente e mais.
 
-Feito pra rodar dentro de um Projeto do Claude (claude.ai). Sem plataforma, sem mensalidade, sem dashboard. Você no controle dos seus dados.
+É uma ferramenta de auditoria e análise. O Claude lê seus dados, diagnostica e recomenda. Aplicar mudança na campanha continua com você, no gerenciador. Tudo aqui roda em modo de leitura, do jeito seguro.
 
-## Como usar
+Feito pra rodar dentro de um Projeto do Claude (claude.ai). Sem plataforma própria, sem mensalidade, sem dashboard. Você no controle dos seus dados.
 
-1. Crie um Projeto no Claude (claude.ai, sidebar esquerda, Projetos, Criar Projeto). Dê um nome tipo "Análise de Tráfego".
-2. Em Conhecimento do Projeto, suba os arquivos `.md` deste repositório que você quer usar.
-3. Abra uma conversa nova dentro do Projeto.
-4. Exporte os dados da sua conta de ads (Google Ads ou Meta Ads Manager) em CSV, ou tire prints, e cole na conversa.
-5. Peça a análise que você quer. O Claude lê o prompt do conhecimento do projeto e roda.
+## Por onde começar
 
-Sem precisar de export toda vez, dá pra conectar via MCP (acesso de leitura direto à conta). Mas funciona perfeitamente só colando os dados, que é o jeito mais simples pra começar.
+1. Primeiro, conecte sua conta de anúncios ao Claude. O passo a passo está no arquivo COMO-CONECTAR.md deste repositório. Leva uns 3 minutos pela via mais fácil. (Se preferir, dá pra pular e só colar os dados na mão, também funciona.)
+2. No Claude (claude.ai), crie um Projeto. Fica na barra lateral esquerda, em Projetos, Criar Projeto. Dê um nome tipo "Análise de Tráfego".
+3. Em Conhecimento do Projeto, suba os arquivos .md da pasta skills/ que você quer usar. Pode subir todos.
+4. Abra uma conversa nova dentro do Projeto.
+5. Peça a análise que quer. Se a conta estiver conectada, o Claude puxa os dados sozinho. Se não, cole o CSV exportado da sua conta.
 
 ## O que tem aqui
 
-Cada arquivo é uma análise:
+Cada arquivo da pasta skills/ é uma análise:
 
-- **diagnostico-cpa** está em: descobre o que fez seu custo por aquisição mudar
-- **caca-desperdicio** está em: acha onde a verba está sendo queimada sem retorno
-- **fadiga-criativo** está em: detecta criativos cansados antes do ROAS cair
-- **auditoria-meta** está em: raio-x completo da conta de Meta Ads
-- **auditoria-google** está em: raio-x completo da conta de Google Ads
-- **planejador-budget** está em: modela o que acontece com o CPA em diferentes níveis de verba
-- **analise-concorrente** está em: desmonta a estratégia de anúncios de um concorrente
-- **teste-ab** está em: desenha e analisa testes A/B com significância estatística
-- **relatorio-cliente** está em: gera o resumo executivo pra mandar pro cliente ou chefe
-- **gerador-utm** está em: cria links UTM consistentes e padronizados
-- **sobreposicao-publico** está em: acha públicos do Meta competindo entre si
-- **mineracao-termos** está em: garimpa termos de busca do Google atrás de oportunidade e desperdício
+- **diagnostico-cpa**: descobre o que fez seu custo por aquisição mudar
+- **caca-desperdicio**: acha onde a verba está sendo queimada e sugere as exclusões
+- **fadiga-criativo**: detecta criativos cansados antes do ROAS cair
+- **auditoria-meta**: raio-x completo da conta de Meta Ads, com nota de saúde
+- **auditoria-google**: raio-x completo da conta de Google Ads, com nota de saúde
+- **planejador-budget**: modela o que acontece com o CPA em diferentes níveis de verba
+- **analise-concorrente**: desmonta a estratégia de anúncios de um concorrente
+- **teste-ab**: desenha e analisa testes A/B com significância estatística
+- **relatorio-cliente**: gera o resumo executivo pra mandar pro cliente ou chefe
+- **gerador-utm**: cria links UTM consistentes e padronizados
+- **sobreposicao-publico**: acha públicos do Meta competindo entre si
+- **mineracao-termos**: garimpa termos de busca do Google e sugere oportunidades e negativas
+
+E o COMO-CONECTAR.md, com o guia de integração da conta.
 
 ## Requisito
 
-Claude Pro ou superior (pra ter acesso a Projetos).
+Claude Pro ou superior (pra ter acesso a Projetos e conectores).
+
+## Segurança
+
+Conecte a conta só por vias oficiais (conector oficial da Meta ou serviços que usam a API oficial, como Porter). Nunca use automação de navegador ou scraping, que vai contra as regras das plataformas. Mantenha tudo em leitura: o Claude analisa e recomenda, você decide e aplica.
 
 ## Quem fez
 
-Montado por Rafael Berezuk. Uso livre. Se te ajudou, me marca lá no Instagram (@rafaelberezuk).
+Montado por Rafael Berezuk. Uso livre. Se te ajudou, deixa uma estrela e me marca lá no Instagram (@rafaelberezuk).
